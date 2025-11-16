@@ -1,0 +1,139 @@
+section.clients{
+    padding: 70px 0;
+
+    @media (max-width: 1399px) {
+        padding: 50px 0;
+    }
+    @media (max-width: 576px) {
+        padding: 35px 0;
+    }
+}
+
+.clients__tabs {
+    padding-top: 50px;
+
+    @media (max-width: 1399px) {
+        padding-top: 40px;
+    }
+    @media (max-width: 576px) {
+        padding-top: 25px;
+    }
+
+    .c-tabs-nav {
+        margin-bottom: 50px;
+        border-bottom: 1px solid #D3D4D6;
+
+        @media (max-width: 1399px) {
+            margin-bottom: 40px;
+        }
+        @media (max-width: 576px) {
+            margin-bottom: 25px;
+            width: 100%;
+            overflow-x: auto;
+            overflow-y: hidden;
+        }
+    }
+
+    .c-tab-link {
+        padding: 15px 30px;
+        position: relative;
+        white-space: nowrap;
+
+        @media (max-width: 576px) {
+            margin-right: 20px;
+            padding: 15px 0;
+
+            &:last-child {
+                margin-right: 0;
+            }
+        }
+
+        &:before {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -2px;
+            height: 0;
+            width: 100%;
+            background-color: $bgPrimary;
+
+            @media (max-width: 576px) {
+                bottom: 0;
+            }
+        }
+
+        &._active {
+            &:before {
+                height: 3px;
+                transition: 0.25s;
+            }
+        }
+    }
+
+    .c-tab-pane {
+        display: flex;
+        justify-content: space-between;
+
+        @media (max-width: 1199px) {
+            flex-direction: column;
+        }
+    }
+}
+
+.clients__about {
+    width: 60%;
+    flex-shrink: 0;
+    display: flex;
+
+    @media (max-width: 1199px) {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    @media (max-width: 767px) {
+        flex-direction: column;
+    }
+
+    &__point {
+        margin-right: 15px;
+        font-size: 14px;
+        width: calc(100% / 3);
+
+        @media (max-width: 767px) {
+            display: flex;
+            width: 100%;
+            margin: 0 0 15px 0;
+
+            &:last-child {
+                margin-bottom: 0;
+            }
+        }
+
+        ._title {
+            font-weight: 600;
+            color: $colorSecondary;
+            margin-bottom: 5px;
+        }
+
+        ._number {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            color: #fff;
+            background-color: $colorSecondary;
+            margin-bottom: 15px;
+            width: 45px;
+            height: 45px;
+            flex-shrink: 0;
+            margin-right: 15px;
+        }
+    }
+}
+
+.clients__image {
+    @media (max-width: 1199px) {
+        img {
+            width: 100%;
+        }
+    }
+}

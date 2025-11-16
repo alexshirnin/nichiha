@@ -1,0 +1,15 @@
+section.advantages {
+  padding: 70px 0;
+}
+@media (max-width: 1399px) {
+  section.advantages {
+    padding: 60px 0;
+  }
+}
+@media (max-width: 576px) {
+  section.advantages {
+    padding: 35px 0;
+  }
+}
+
+/*# sourceMappingURL=advantages.css.map */

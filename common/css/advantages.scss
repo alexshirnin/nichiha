@@ -1,0 +1,135 @@
+section.advantages {
+    padding: 70px 0;
+
+    @media (max-width: 1399px) {
+        padding: 50px 0;
+    }
+    @media (max-width: 576px) {
+        padding: 35px 0;
+    }
+}
+
+.advantages__list {
+    display: flex;
+    flex-wrap: wrap;
+    width: calc(100% + 16px);
+    margin: 0 -8px;
+
+    @media (max-width: 991px) {
+        margin: 0;
+        width: 100%;
+    }
+}
+
+.advantages__point {
+    width: calc((100% / 4) - 16px);
+    margin: 8px;
+    background-color: #F1F2F6;
+    padding: 45px;
+    display: flex;
+    flex-direction: column;
+
+    @media (max-width: 1199px) {
+        width: calc((100% / 3) - 16px);
+    }
+    @media (max-width: 991px) {
+        margin: 0;
+        width: 100%;
+        height: 100%;
+        padding: 30px;
+    }
+    @media (max-width: 767px) {
+        padding: 25px;
+    }
+
+    &._longevity {
+        background-color: #1D334A;
+
+        ._title {
+            color: #F1F2F6;
+        }
+
+        ._text {
+            color: #D3D4D6;
+        }
+    }
+
+    &._eco {
+        background-color: #009B40;
+
+        ._title {
+            color: #F1F2F6;
+        }
+
+        ._text {
+            color: #D3D4D6;
+        }
+    }
+
+    &._image {
+        padding: 0;
+        cursor: default;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    }
+
+    ._title {
+        text-transform: uppercase;
+        margin-bottom: 30px;
+        font-size: 18px;
+        font-weight: 600;
+        color: $colorSecondary;
+
+        @media (max-width: 767px) {
+            margin-bottom: 15px;
+        }
+    }
+
+    ._text {
+        color: $colorPrimary;
+    }
+}
+
+.advantages-slider {
+    .owl-stage {
+        display: flex;
+        margin-left: -100px;
+
+        @media (max-width: 767px) {
+            margin-left: -50px;
+        }
+        @media (max-width: 649px) {
+            margin-left: -20px;
+        }
+        @media (max-width: 599px) {
+            margin-left: -100px;
+        }
+        @media (max-width: 499px) {
+            margin-left: -50px;
+        }
+        @media (max-width: 419px) {
+            margin-left: -20px;
+        }
+        @media (max-width: 349px) {
+            margin-left: 0;
+        }
+    }
+
+    .owl-nav {
+        width: 100%;
+        margin-top: 20px;
+        display: flex;
+        justify-content: space-between;
+
+        [class*='owl-'] {
+            margin: 0;
+            padding: 0;
+            transform: unset;
+            position: static;
+        }
+    }
+}

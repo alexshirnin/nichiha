@@ -1,0 +1,217 @@
+section.configurator {
+    padding: 70px 0;
+
+    @media (max-width: 1399px) {
+        padding: 50px 0;
+    }
+    @media (max-width: 576px) {
+        padding: 35px 0;
+    }
+}
+
+.configurator-form__wrap {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.configurator-form__block {
+    width: calc((100% / 3) - 8px);
+    margin-bottom: 15px;
+
+    @media (max-width: 1199px) {
+        width: calc((100% / 2) - 8px);
+    }
+    @media (max-width: 576px) {
+        width: 100%;
+    }
+
+    label {
+        display: inline-block;
+        font-size: 14px;
+        margin-bottom: 5px;
+    }
+
+    input,
+    .nice-select {
+        border: 1px solid rgba(#D3D4D6, 0.5);
+        padding: 4px 15px;
+        background-color: #fff;
+        color: $colorSecondary;
+        text-transform: none;
+        border-radius: 0;
+        transition: 0.25s;
+
+        &:hover {
+            border-color: $colorAccent;
+        }
+    }
+
+    button.button {
+        padding: 11px 15px;
+        width: 100%;
+        height: 50px;
+    }
+
+    .modal-button button,
+    .modal-button button:disabled {
+        background-color: $colorSecondary;
+    }
+
+    ._options {
+        font-size: 14px;
+        color: $colorSecondary;
+        display: flex;
+        flex-wrap: wrap;
+
+        &__point {
+            padding: 4px 15px;
+            height: 50px;
+            border: 1px solid rgba(#D3D4D6, 0.5);
+            background-color: #FBFCFD;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 5px;
+            margin-bottom: 5px;
+            cursor: pointer;
+            flex-grow: 1;
+            transition: 0.25s;
+
+            @media (max-width: 576px) {
+                font-size: 14px;
+                padding: 4px 10px;
+            }
+
+            &:last-child {
+                margin-right: 0;
+            }
+
+            &:hover {
+                border-color: rgba($colorAccent, 0.5);
+            }
+
+            &._active {
+                border-color: $colorAccent;
+            }
+        }
+    }
+
+    &._dops {
+        @media (max-width: 1199px) {
+            width: auto;
+        }
+        @media (max-width: 576px) {
+            width: 100%;
+        }
+    }
+}
+
+.configurator-form__total {
+    margin-bottom: 30px;
+
+    ._price {
+        color: $colorSecondary;
+        font-size: 26px;
+        display: flex;
+
+        @media (max-width: 1199px) {
+            font-size: 24px;
+        }
+        @media (max-width: 576px) {
+            font-size: 20px;
+        }
+        @media (max-width: 499px) {
+            flex-direction: column;
+        }
+    }
+
+    ._discount {
+        color: $colorAccent;
+        font-size: 20px;
+        display: flex;
+        padding-top: 5px;
+
+        @media (max-width: 1199px) {
+            font-size: 19px;
+        }
+        @media (max-width: 576px) {
+            font-size: 18px;
+        }
+        @media (max-width: 499px) {
+            flex-direction: column;
+        }
+    }
+
+    ._quote {
+        color: #9E9E9E;
+        font-size: 12px;
+        padding-top: 10px;
+    }
+
+    ._title {
+        width: 100%;
+        max-width: 320px;
+
+        @media (max-width: 1199px) {
+            max-width: 300px;
+        }
+        @media (max-width: 499px) {
+            max-width: 100%;
+        }
+    }
+}
+
+
+.configurator-form__send {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-end;
+
+    @media (max-width: 767px) {
+        align-items: inherit;
+    }
+
+    .configurator-form__block {
+        @media (max-width: 1199px) {
+            width: calc((100% / 3) - 8px);
+        }
+        @media (max-width: 767px) {
+            width: calc((100% / 2) - 8px);
+        }
+        @media (max-width: 576px) {
+            width: 100%;
+        }
+    }
+
+    .configurator-form__button {
+        width: calc((100% / 3) - 8px);
+        margin-bottom: 15px;
+
+        @media (max-width: 767px) {
+            width: calc((100% / 2) - 8px);
+        }
+        @media (max-width: 576px) {
+            width: 100%;
+        }
+
+        .button{
+            width: 100%;
+        }
+    }
+
+    .configurator-form__check {
+        @media (max-width: 767px) {
+            width: calc((100% / 2) - 8px);
+            margin-bottom: 15px;
+        }
+        @media (max-width: 576px) {
+            width: 100%;
+            margin-bottom: 0;
+        }
+    }
+}
+
+

@@ -1,0 +1,15 @@
+section.review {
+  padding: 70px 0;
+}
+@media (max-width: 1399px) {
+  section.review {
+    padding: 50px 0;
+  }
+}
+@media (max-width: 576px) {
+  section.review {
+    padding: 35px 0;
+  }
+}
+
+/*# sourceMappingURL=review.css.map */

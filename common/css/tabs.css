@@ -1,0 +1,49 @@
+.c-tab-pane {
+  visibility: hidden;
+  height: 0;
+  opacity: 0;
+}
+
+.c-tab-pane._active {
+  visibility: visible;
+  height: auto;
+  opacity: 1;
+  transition: 1s;
+  transition-delay: 0.05s;
+}
+
+.c-tabs .c-tabs-nav {
+  font-size: 20px;
+  padding: 12px;
+  background-color: #F6F6F6;
+  border-radius: 32px;
+  display: flex;
+}
+@media (max-width: 1399px) {
+  .c-tabs .c-tabs-nav {
+    font-size: 18px;
+  }
+}
+@media (max-width: 767px) {
+  .c-tabs .c-tabs-nav {
+    font-size: 16px;
+  }
+}
+.c-tabs .c-tab-link {
+  -webkit-tap-highlight-color: transparent;
+  tap-highlight-color: transparent;
+  padding: 12px 24px;
+  text-decoration: none;
+  border-radius: 32px;
+  transition: 0s;
+}
+.c-tabs .c-tab-link._active {
+  background-color: #224738;
+  color: #fff;
+}
+.c-tabs .c-tab-link:hover:not(._active) {
+  color: #578779;
+  background-color: #ECEDEC;
+}
+
+/*# sourceMappingURL=tabs.css.map */

@@ -1,0 +1,38 @@
+.c-tab-pane {
+    visibility: hidden;
+    height: 0;
+    opacity: 0;
+}
+
+.c-tab-pane._active {
+    visibility: visible;
+    height: auto;
+    opacity: 1;
+    transition: 0.5s;
+    transition-delay: 0.05s;
+}
+
+.c-tabs-nav {
+    display: flex;
+    font-size: 18px;
+
+    @media (max-width: 767px) {
+        font-size: 16px;
+    }
+}
+
+.c-tab-link {
+    color: $colorPrimary;
+    -webkit-tap-highlight-color: transparent;
+    tap-highlight-color: transparent;
+    text-decoration: none;
+    transition: 0s;
+
+    &._active {
+        color: $colorSecondary;
+    }
+
+    &:hover:not(._active) {
+        color: $colorSecondary;
+    }
+}

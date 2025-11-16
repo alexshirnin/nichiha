@@ -1,0 +1,103 @@
+section.form-footer {
+    padding: 70px 0;
+
+    @media (max-width: 1399px) {
+        padding: 50px 0 70px;
+    }
+    @media (max-width: 576px) {
+        padding: 35px 0 70px;
+    }
+
+    > .container {
+        display: flex;
+
+        @media (max-width: 991px) {
+            flex-direction: column-reverse;
+        }
+    }
+
+    .form-title {
+        @media (max-width: 991px) {
+            margin-bottom: 15px;
+        }
+    }
+}
+
+.form-footer__wrap {
+    color: $colorSecondary;
+    max-width: 420px;
+    padding: 30px;
+    background: #F1F2F6;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: absolute;
+    left: 110px;
+    top: 80px;
+    z-index: 2;
+
+    input {
+        background-color: #fff;
+        text-transform: none;
+        border-color: #1D334A;
+    }
+
+    @media (max-width: 1299px) {
+        top: 50px;
+    }
+    @media (max-width: 1199px) {
+        top: unset;
+        bottom: 30px;
+        left: 45px;
+    }
+    @media (max-width: 767px) {
+        position: static;
+        max-width: 100%;
+        background: none;
+        padding: 25px 0 0 0;
+
+        .modal-button {
+            width: 100%;
+            max-width: 350px;
+            margin: 0 auto 10px;
+        }
+    }
+    @media (max-width: 576px) {
+        .modal-button {
+            max-width: 100%;
+        }
+    }
+
+    .mob-2-col {
+        @media (max-width: 767px) {
+            display: flex;
+            justify-content: space-between;
+
+            .modal-form--wrap {
+                width: calc(50% - 10px);
+            }
+        }
+
+        @media (max-width: 576px) {
+            flex-direction: column;
+
+            .modal-form--wrap {
+                width: 100%;
+            }
+        }
+    }
+}
+
+.form-footer__image {
+    img,
+    picture{
+        min-height: 560px;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+
+        @media (max-width: 767px) {
+            min-height: 300px;
+        }
+    }
+}
